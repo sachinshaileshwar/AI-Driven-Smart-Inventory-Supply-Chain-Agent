@@ -1,0 +1,61 @@
+# Python Bytecode and Caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# Testing and Coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Environment Variables and Secrets
+.env
+.env.*
+!.env.example
+
+# Local SQLite Database Files (keep directory tracked via .gitkeep)
+*.db
+*.sqlite
+*.sqlite3
+data/database/*.db
+data/database/*.sqlite
+data/database/*.sqlite3
+!data/database/.gitkeep
+
+# Processed, Synthetic, and Raw Datasets (Raw data instructions kept in data/raw/README.md)
+data/raw/*
+!data/raw/README.md
+data/processed/*
+!data/processed/.gitkeep
+data/synthetic/*
+!data/synthetic/.gitkeep
+
+# Experiment Results & Generated Artifacts
+experiments/results/*
+!experiments/results/.gitkeep
+
+# React Frontend Dependencies & Build Artifacts
+frontend/node_modules/
+frontend/dist/

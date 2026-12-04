@@ -1,0 +1,97 @@
+{
+  "created_at": "2026-12-03T09:22:54.226777",
+  "simulation_period": {
+    "start_date": "2011-11-01",
+    "end_date": "2011-12-09",
+    "simulation_days": 39
+  },
+  "skus_evaluated": [
+    "23166",
+    "22197",
+    "84077",
+    "85099B",
+    "85123A",
+    "84879",
+    "21212",
+    "22492"
+  ],
+  "simulation_config": {
+    "base_lead_time_days": 7,
+    "service_level_target": 0.95,
+    "annual_holding_rate": 0.2,
+    "order_fixed_cost": 50.0,
+    "stockout_penalty_multiplier": 2.0,
+    "random_seed": 42,
+    "forecast_horizon_days": 7,
+    "min_order_qty": 0,
+    "fixed_rop_override": null
+  },
+  "reproducibility": {
+    "random_seed": 42,
+    "python_version": "3.9.6",
+    "platform": "macOS-26.0.1-arm64-arm-64bit",
+    "dataset_path": "/Users/sachinshaileshwar/Final year project/data/processed/daily_sales_regularized.csv"
+  },
+  "policy_comparison": [
+    {
+      "policy_name": "Policy A",
+      "sku_count": 8,
+      "simulation_days": 39,
+      "total_demand": 51356.0,
+      "units_fulfilled": 46703.0,
+      "units_unfulfilled": 4653.0,
+      "stockout_days": 15,
+      "stockout_frequency": 0.048232,
+      "stockout_units": 4653.0,
+      "fill_rate": 0.909397,
+      "average_inventory": 44066.9184,
+      "total_holding_cost": 1048.8308,
+      "average_daily_holding_cost": 26.8931,
+      "ordering_cost": 700.0,
+      "stockout_cost": 12858.332,
+      "total_inventory_cost": 14607.1628,
+      "number_of_purchase_orders": 14,
+      "average_replenishment_lead_time": 7.4286
+    },
+    {
+      "policy_name": "Policy B",
+      "sku_count": 8,
+      "simulation_days": 39,
+      "total_demand": 51356.0,
+      "units_fulfilled": 47722.0,
+      "units_unfulfilled": 3634.0,
+      "stockout_days": 12,
+      "stockout_frequency": 0.038585,
+      "stockout_units": 3634.0,
+      "fill_rate": 0.929239,
+      "average_inventory": 55664.8763,
+      "total_holding_cost": 1122.0395,
+      "average_daily_holding_cost": 28.7702,
+      "ordering_cost": 700.0,
+      "stockout_cost": 11126.032,
+      "total_inventory_cost": 12948.0715,
+      "number_of_purchase_orders": 14,
+      "average_replenishment_lead_time": 7.2143
+    },
+    {
+      "policy_name": "Policy C",
+      "sku_count": 8,
+      "simulation_days": 39,
+      "total_demand": 51356.0,
+      "units_fulfilled": 47722.0,
+      "units_unfulfilled": 3634.0,
+      "stockout_days": 12,
+      "stockout_frequency": 0.038585,
+      "stockout_units": 3634.0,
+      "fill_rate": 0.929239,
+      "average_inventory": 60741.9789,
+      "total_holding_cost": 1220.151,
+      "average_daily_holding_cost": 31.2859,
+      "ordering_cost": 700.0,
+      "stockout_cost": 11126.032,
+      "total_inventory_cost": 13046.183,
+      "number_of_purchase_orders": 14,
+      "average_replenishment_lead_time": 7.9286
+    }
+  ]
+}

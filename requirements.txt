@@ -1,0 +1,19 @@
+# Core Numerical & Data Processing
+pandas>=1.5.0,<3.0.0
+numpy>=1.23.0,<2.0.0
+
+# Machine Learning & Statistical Modeling
+scikit-learn>=1.2.0,<1.6.0
+
+# Visualization & Interactive UI
+plotly>=5.15.0,<6.0.0
+streamlit>=1.26.0,<1.40.0
+
+# Backend API Layer (FastAPI + Pydantic)
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.30.0,<1.0.0
+pydantic>=2.9.0,<3.0.0
+httpx>=0.27.0,<1.0.0
+
+# Testing & Quality Assurance
+pytest>=7.3.0,<9.0.0

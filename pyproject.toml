@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smart-inventory-agent"
+version = "0.1.0"
+description = "AI-Driven Smart Inventory and Supply Chain Agent: Integrating Demand Forecasting and Supplier Risk Analysis for Intelligent Inventory Optimization"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Final Year Engineering Research Team" }
+]
+dependencies = [
+    "pandas>=1.5.0,<3.0.0",
+    "numpy>=1.23.0,<2.0.0",
+    "scikit-learn>=1.2.0,<1.6.0",
+    "plotly>=5.15.0,<6.0.0",
+    "streamlit>=1.26.0,<1.40.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.3.0,<9.0.0",
+]
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+addopts = "-v --strict-markers"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+]
